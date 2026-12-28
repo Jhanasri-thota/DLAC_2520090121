@@ -1,0 +1,20 @@
+{
+    "Skill": "DLAC Skill 16",
+    "Title": "TensorRT Engine Selection and Accuracy-Latency Trade-off",
+    "Device": "cpu",
+    "FP32 Latency": 4.211525499954405,
+    "FP16 Latency": null,
+    "Mean Absolute Error": null,
+    "RMSE": null,
+    "Prediction Agreement": null,
+    "Results": [
+        {
+            "Precision": "FP32",
+            "Runtime": "PyTorch",
+            "Median Latency (ms)": 4.211525499954405,
+            "P95 Latency (ms)": 12.513160499946705,
+            "Mean Absolute Error": 0,
+            "Prediction Agreement (%)": 100
+        }
+    ]
+}

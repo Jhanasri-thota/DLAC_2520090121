@@ -1,0 +1,2 @@
+Precision,Runtime,Median Latency (ms),P95 Latency (ms),Mean Absolute Error,Prediction Agreement (%)
+FP32,PyTorch,4.211525499954405,12.513160499946705,0,100
